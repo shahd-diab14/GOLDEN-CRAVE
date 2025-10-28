@@ -1,0 +1,37 @@
+.hero-section {
+    min-height: 90vh;
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: flex-start; 
+    padding-left: 5%;
+    text-align: left;
+    background-color: rgba(0, 0, 0, 0.2); 
+}
+
+.hero-content {
+    max-width: 600px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5); 
+    border-radius: 10px;
+}
+.hero-content h1 {
+    font-size: 4rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: var(--text-light); 
+    text-shadow: none; 
+}
+.description-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.hero-illustration {
+    display: none; 
+}
+.TypeAnimation-cursor {
+    color: var(--primary-color);
+    font-size: 4rem; 
+    opacity: 1;
+}

@@ -1,0 +1,59 @@
+*{
+    box-sizing: border-box;
+}
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-image: url(img/2.jpeg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: var(--text-light);
+    font-family: var(--font-family-sans);
+    padding: 0;
+    scroll-behavior: smooth;
+    min-height: 100vh; 
+    overflow-x: hidden;
+    width: 100%;
+
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+:root {
+    --primary-color: #D4AF37;        
+    --secondary-color: #1a1a1d;      
+    --text-light: #F5F5F5;           
+    --font-family-serif: 'Georgia', serif; 
+    --font-family-sans: 'Helvetica Neue', sans-serif;
+}
+h1, h2, h3, .restaurant-logo {
+    font-family: var(--font-family-serif); 
+    color: var(--primary-color); 
+    text-shadow: 0 0 5px rgba(212, 175, 55, 0.4); 
+}
+
+.connect-btn, .reserve-btn, .connect-link {
+    background-color: var(--primary-color);
+    color: #1a1a1d; 
+    border: none;
+    padding: 10px 25px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.7); 
+    transition: all 0.3s ease-in-out;
+    text-decoration: none; 
+    display: inline-block;
+}
+
+.connect-btn:hover, .reserve-btn:hover, .connect-link:hover {
+    background-color: #F0D488; 
+    box-shadow: 0 0 15px rgba(212, 175, 55, 1); 
+}
+.App{
+    overflow-x: hidden;
+    width: 100%;
+}

@@ -1,0 +1,14 @@
+.reservation-form-container{
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.3);
+    height: 350px;
+    width: 500px;
+    line-height: 30px;
+    padding: 10px 0;
+    margin: auto;
+}
+input , select{
+    width: 150px;
+    height: 30px;
+   margin: 10px 10px;
+}

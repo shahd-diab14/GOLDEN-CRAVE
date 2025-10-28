@@ -1,0 +1,73 @@
+.menu-section {
+    padding: 80px 0;
+    text-align: center;
+}
+.menu-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+.menu-tab {
+    background-color: var(--secondary-color); 
+    color: var(--text-light);
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 20px; 
+    transition: all 0.3s ease-in-out;
+}
+.menu-tab.active {
+    background-color: var(--primary-color); 
+    color: var(--text-light);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 15px rgba(153, 51, 255, 0.8); 
+}
+.menu-tab:not(.active):hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px rgba(153, 51, 255, 0.5);
+}
+.menu-items-grid {
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px; 
+    padding: 0 5%;
+}
+.menu-item-card {
+    background-color: var(--secondary-color); 
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    border-radius: 15px; 
+    overflow: hidden; 
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+.menu-item-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(153, 51, 255, 0.4); 
+}
+.item-image-container {
+    height: 200px; 
+    overflow: hidden;
+}
+.menu-item-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    transition: transform 0.5s;
+}
+.menu-item-card:hover .menu-item-image {
+    transform: scale(1.05); 
+}
+.item-info {
+    padding: 15px;
+}
+.order-btn{
+    background-color: goldenrod;
+    height: 30px;
+    border: 1px solid goldenrod;
+    border-radius: 5px;
+}
+.order-btn:focus{
+background-color: white;
+}
